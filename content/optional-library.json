@@ -1,0 +1,501 @@
+{
+  "catalog": [
+    {
+      "path": "01 Books/01 NIOS Political Science - Selected Chapters/11 Parliament.pdf",
+      "title": "Parliament",
+      "group": "NIOS Political Science - Selected Chapters",
+      "pages": 13,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/01 NIOS Political Science - Selected Chapters/16 Local Government.pdf",
+      "title": "Local Government",
+      "group": "NIOS Political Science - Selected Chapters",
+      "pages": 25,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/01 NIOS Political Science - Selected Chapters/17 Universal Adult Franchise and Methods of Representation.pdf",
+      "title": "Universal Adult Franchise and Methods of Representation",
+      "group": "NIOS Political Science - Selected Chapters",
+      "pages": 9,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/01 NIOS Political Science - Selected Chapters/18 Electoral System in India.pdf",
+      "title": "Electoral System in India",
+      "group": "NIOS Political Science - Selected Chapters",
+      "pages": 13,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/02 NCERT Democratic Politics II/00 Prelims.pdf",
+      "title": "Prelims",
+      "group": "NCERT Democratic Politics II",
+      "pages": 14,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/02 NCERT Democratic Politics II/Chapter 01.pdf",
+      "title": "Power Sharing",
+      "group": "NCERT Democratic Politics II",
+      "pages": 12,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/02 NCERT Democratic Politics II/Chapter 02.pdf",
+      "title": "Federalism",
+      "group": "NCERT Democratic Politics II",
+      "pages": 16,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/02 NCERT Democratic Politics II/Chapter 03.pdf",
+      "title": "Gender, Religion and Caste",
+      "group": "NCERT Democratic Politics II",
+      "pages": 17,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/02 NCERT Democratic Politics II/Chapter 04.pdf",
+      "title": "Political Parties",
+      "group": "NCERT Democratic Politics II",
+      "pages": 17,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/02 NCERT Democratic Politics II/Chapter 05.pdf",
+      "title": "Outcomes of Democracy",
+      "group": "NCERT Democratic Politics II",
+      "pages": 12,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps201.pdf",
+      "title": "Constitution: Why and How?",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 25,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps202.pdf",
+      "title": "Rights in the Indian Constitution",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 25,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps203.pdf",
+      "title": "Election and Representation",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 27,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps204.pdf",
+      "title": "Executive",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 22,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps205.pdf",
+      "title": "Legislature",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 24,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps206.pdf",
+      "title": "Judiciary",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 26,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps207.pdf",
+      "title": "Federalism",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 26,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps208.pdf",
+      "title": "Local Governments",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 20,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps209.pdf",
+      "title": "Constitution as a Living Document",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 24,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps210.pdf",
+      "title": "The Philosophy of the Constitution",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 23,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/03 NCERT Indian Constitution at Work/keps2ps.pdf",
+      "title": "Prelims",
+      "group": "NCERT Indian Constitution at Work",
+      "pages": 14,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/00 Prelims.pdf",
+      "title": "Prelims",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 13,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 01.pdf",
+      "title": "Challenges of Nation Building",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 24,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 02.pdf",
+      "title": "Era of One-Party Dominance",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 18,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 03.pdf",
+      "title": "Politics of Planned Development",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 10,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 04.pdf",
+      "title": "India's External Relations",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 18,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 05.pdf",
+      "title": "Challenges to and Restoration of the Congress System",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 20,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 06.pdf",
+      "title": "The Crisis of Democratic Order",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 20,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 07.pdf",
+      "title": "Regional Aspirations",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 24,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/04 NCERT Politics in India Since Independence/Chapter 08.pdf",
+      "title": "Recent Developments in Indian Politics",
+      "group": "NCERT Politics in India Since Independence",
+      "pages": 25,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess201.pdf",
+      "title": "Development",
+      "group": "jess2dd",
+      "pages": 16,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess202.pdf",
+      "title": "Sectors of the Indian Economy",
+      "group": "jess2dd",
+      "pages": 20,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess203.pdf",
+      "title": "Money and Credit",
+      "group": "jess2dd",
+      "pages": 16,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess204.pdf",
+      "title": "Globalisation and the Indian Economy",
+      "group": "jess2dd",
+      "pages": 20,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess205.pdf",
+      "title": "Consumer Rights",
+      "group": "jess2dd",
+      "pages": 19,
+      "bundled": false
+    },
+    {
+      "path": "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess2ps.pdf",
+      "title": "Prelims",
+      "group": "jess2dd",
+      "pages": 13,
+      "bundled": false
+    },
+    {
+      "path": "02 Constitution and voting/02 ECI Voter Registration Guidelines.pdf",
+      "title": "ECI Voter Registration Guidelines",
+      "group": "Constitution and voting",
+      "pages": 1,
+      "bundled": false
+    },
+    {
+      "path": "03 Everyday law and rights/01 DoPT Right to Information Guide.pdf",
+      "title": "DoPT Right to Information Guide",
+      "group": "Everyday law and rights",
+      "pages": 28,
+      "bundled": false
+    },
+    {
+      "path": "03 Everyday law and rights/02 Legal Aid and Lok Adalats.pdf",
+      "title": "Legal Aid and Lok Adalats",
+      "group": "Everyday law and rights",
+      "pages": 15,
+      "bundled": false
+    },
+    {
+      "path": "03 Everyday law and rights/04 Consumer Complaint Filing - e-Jagriti.pdf",
+      "title": "Consumer Complaint Filing - e-Jagriti",
+      "group": "Everyday law and rights",
+      "pages": 13,
+      "bundled": false
+    },
+    {
+      "path": "03 Everyday law and rights/05 Labour Codes and Central Rules - Ministry FAQs.pdf",
+      "title": "Labour Codes and Central Rules - Ministry FAQs",
+      "group": "Everyday law and rights",
+      "pages": 59,
+      "bundled": false
+    },
+    {
+      "path": "04 Taxes and money/03 GST Council GST FAQs.pdf",
+      "title": "GST Council GST FAQs",
+      "group": "Taxes and money",
+      "pages": 561,
+      "bundled": false
+    },
+    {
+      "path": "04 Taxes and money/06 Union Budget 2026-27 at a Glance.pdf",
+      "title": "Union Budget 2026-27 at a Glance",
+      "group": "Taxes and money",
+      "pages": 25,
+      "bundled": false
+    }
+  ],
+  "links": {
+    "01 Books/02 NCERT Democratic Politics II/Chapter 01.pdf": {
+      "2": [
+        "https://www.belgium.be/en"
+      ],
+      "3": [
+        "https://www.gov.lk"
+      ],
+      "6": [
+        "https://www.bundestag.de/en"
+      ]
+    },
+    "01 Books/02 NCERT Democratic Politics II/Chapter 02.pdf": {
+      "10": [
+        "http://www.censusindia.gov.in"
+      ]
+    },
+    "01 Books/02 NCERT Democratic Politics II/Chapter 03.pdf": {
+      "6": [
+        "http://archive.ipu.org/wmn-e/world.htm"
+      ]
+    },
+    "01 Books/03 NCERT Indian Constitution at Work/keps201.pdf": {
+      "15": [
+        "http://164.100.47.194/loksabha/constituent/facts.html"
+      ]
+    },
+    "01 Books/03 NCERT Indian Constitution at Work/keps202.pdf": {
+      "17": [
+        "http://www.nhrc.nic.in"
+      ]
+    },
+    "01 Books/03 NCERT Indian Constitution at Work/keps203.pdf": {
+      "4": [
+        "http://aceproject.org",
+        "https://eci.gov.in"
+      ],
+      "27": [
+        "http://ecisveep.nic.in"
+      ]
+    },
+    "01 Books/03 NCERT Indian Constitution at Work/keps2ps.pdf": {
+      "6": [
+        "http://parliamentofindia.nic.in/"
+      ]
+    },
+    "01 Books/04 NCERT Politics in India Since Independence/00 Prelims.pdf": {
+      "11": [
+        "https://www.thesouthasian.org"
+      ],
+      "12": [
+        "http://members.tripod.com/~SundeepDougal/Faiz.html",
+        "https://www.chowk.com"
+      ]
+    },
+    "01 Books/04 NCERT Politics in India Since Independence/Chapter 03.pdf": {
+      "5": [
+        "http://niti.gov.in"
+      ]
+    },
+    "01 Books/04 NCERT Politics in India Since Independence/Chapter 07.pdf": {
+      "4": [
+        "https://pib.gov.in"
+      ]
+    },
+    "01 Books/04 NCERT Politics in India Since Independence/Chapter 08.pdf": {
+      "8": [
+        "http://pmindia.gov.in/en"
+      ],
+      "15": [
+        "https://main.sci.gov.in/"
+      ],
+      "20": [
+        "http://loksabha.nic.in"
+      ],
+      "22": [
+        "http://eci.nic.in",
+        "http://loksabha.nic.in"
+      ]
+    },
+    "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess201.pdf": {
+      "1": [
+        "https://www.budgetindia.nic.in",
+        "https://www.rbi.org",
+        "https://www.undp.org,www.worldbank.org"
+      ],
+      "16": [
+        "http://rchiips.org"
+      ]
+    },
+    "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess203.pdf": {
+      "1": [
+        "https://www.nabard.org",
+        "https://www.rbi.org"
+      ]
+    },
+    "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess204.pdf": {
+      "1": [
+        "http://www.wto.org",
+        "https://www.corporatewatch.org.uk",
+        "https://www.ilo.org"
+      ]
+    },
+    "01 Books/05 NCERT Understanding Economic Development/jess2dd/jess205.pdf": {
+      "1": [
+        "https://www.cuts\u0002international.org"
+      ]
+    },
+    "03 Everyday law and rights/01 DoPT Right to Information Guide.pdf": {
+      "11": [
+        "http://www.persmin.nic.in/",
+        "http://www.rtionline.gov.in/",
+        "https://www.persmin.nic.in",
+        "https://www.rtionline.gov.in"
+      ],
+      "17": [
+        "http://www.cic.gov.in/",
+        "https://www.cic.gov.in"
+      ]
+    },
+    "03 Everyday law and rights/04 Consumer Complaint Filing - e-Jagriti.pdf": {
+      "1": [
+        "https://www.meity.gov.in/",
+        "https://www.nic.in/"
+      ]
+    },
+    "03 Everyday law and rights/05 Labour Codes and Central Rules - Ministry FAQs.pdf": {
+      "5": [
+        "https://bit.ly/4dS5Dfj"
+      ],
+      "6": [
+        "https://bit.ly/4dS5Dfj"
+      ],
+      "7": [
+        "https://bit.ly/4dS5Dfj"
+      ]
+    },
+    "04 Taxes and money/03 GST Council GST FAQs.pdf": {
+      "140": [
+        "https://www.gst.gov.in"
+      ],
+      "152": [
+        "http://www.gst.gov.in/",
+        "https://www.gst.gov.in"
+      ],
+      "155": [
+        "https://www.gst.gov.in"
+      ],
+      "156": [
+        "https://www.gst.gov.inURL"
+      ],
+      "270": [
+        "http://www.ewaybillgst.gov.in/",
+        "https://www.ewaybillgst.gov.in"
+      ],
+      "408": [
+        "http://www.gstcouncil.gov.in/sites/default/files/AAAR-as\u0002on-14-12-2018.pdf",
+        "http://www.gstcouncil.gov.in/sites/default/files/AAAR-as-on-14-12-2018.pdf",
+        "http://www.gstcouncil.gov.in/sites/default/files/Details%",
+        "http://www.gstcouncil.gov.in/sites/default/files/Details%20of%20AAR%2030-11-18.pdf"
+      ],
+      "413": [
+        "http://gstcouncil.gov.in/orders-appellate-authority\u0002advance-ruling",
+        "http://gstcouncil.gov.in/orders-appellate-authority-advance-ruling",
+        "http://gstcouncil.gov.in/rulings-by-advance-authority"
+      ],
+      "533": [
+        "http://www.gst.gov.in/",
+        "https://www.gst.gov.in"
+      ],
+      "539": [
+        "https://selfservice.gstsystem.in/"
+      ],
+      "540": [
+        "https://www.facebook.com/gstsystemsindia/",
+        "https://www.gst.gov.in/help",
+        "https://www.youtube.com/c/GoodsandServicesTaxNetwo",
+        "https://www.youtube.com/c/GoodsandServicesTaxNetwork"
+      ],
+      "555": [
+        "http://www.naa.gov.in/complaint.php"
+      ],
+      "556": [
+        "http://www.naa.gov.in/",
+        "http://www.naa.gov.in/docs/screening%20committees%2020-08-18.xlsx",
+        "http://www.naa.gov.in/page.php?id=guidelines-for\u0002consumers",
+        "http://www.naa.gov.in/page.php?id=guidelines-for-consumers"
+      ],
+      "558": [
+        "http://www.naa.gov.in/complaint.php"
+      ],
+      "561": [
+        "http://www.naa.gov.in/news.php?cat=2"
+      ]
+    }
+  }
+}

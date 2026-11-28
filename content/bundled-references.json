@@ -1,0 +1,42 @@
+[
+  {
+    "path": "01 Books/00 Citizens Field Guide.pdf",
+    "title": "Citizen’s field guide · practical examples",
+    "group": "Books"
+  },
+  {
+    "path": "02 Constitution and voting/01 Constitution of India.pdf",
+    "title": "Constitution of India · Legislative Department",
+    "group": "Constitution and voting"
+  },
+  {
+    "path": "03 Everyday law and rights/03 BPRD Criminal Procedure Handbook.pdf",
+    "title": "Criminal procedure handbook · BPR&D",
+    "group": "Everyday law and rights"
+  },
+  {
+    "path": "03 Everyday law and rights/06 Bharatiya Nyaya Sanhita 2023.pdf",
+    "title": "Bharatiya Nyaya Sanhita, 2023 · original Gazette",
+    "group": "Everyday law and rights"
+  },
+  {
+    "path": "03 Everyday law and rights/07 Bharatiya Nagarik Suraksha Sanhita 2023.pdf",
+    "title": "Bharatiya Nagarik Suraksha Sanhita, 2023 · original Gazette",
+    "group": "Everyday law and rights"
+  },
+  {
+    "path": "04 Taxes and money/02 Income Tax Forms Mapping.pdf",
+    "title": "Income tax forms mapping · Income Tax Department",
+    "group": "Taxes and money"
+  },
+  {
+    "path": "04 Taxes and money/04 RBI Financial Awareness Messages.pdf",
+    "title": "Financial Awareness Messages · Reserve Bank of India",
+    "group": "Taxes and money"
+  },
+  {
+    "path": "04 Taxes and money/05 Income-tax Act 2025 - Original Gazette.pdf",
+    "title": "Income-tax Act, 2025 · original Gazette",
+    "group": "Taxes and money"
+  }
+]

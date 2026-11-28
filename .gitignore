@@ -1,0 +1,17 @@
+/reader/01 Books/
+/reader/02 Constitution and voting/
+/reader/03 Everyday law and rights/
+/reader/04 Taxes and money/
+/reader/05 Additional PDFs/**/*.pdf
+/build/
+__pycache__/
+.venv/
+*.apk
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+local.properties
